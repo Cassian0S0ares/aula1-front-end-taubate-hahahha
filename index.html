@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      #dynqas{
+        cursor: grab;
+        margin: 0;
+        padding: 0;
+      }
+      #boxa, #boxb {
+        float: left;    width: 100px; height: 200px; padding: 10px; margin: 10px; font-size: 70%;
+      }
+      #boxA { background-color: blue; }
+        #boxB { background-color: green; }
+    </style>
+    <script type="text/javascript">
+    function dragStrart(ev) {
+        ev.dataTransfer.setData("ID", ev.target.getAttribute('id'));
+    }
+    function dragOver(ev) {return false; }
+
+    function dragDrop(ev) {
+        var idelt = ev.dataTransfer.getData("ID");
+        ev.target.appendChild(document.getElementById(idelt));
+    }
+</script>
+</head>
+<body>
+    <h1>Olá mundo</h1>
+    <p>pq sempre essa frase?</p>
+    <div id="boxa" ondrop="return dragDrop(event)"
+    ondragover="return dragOver(event)">    
+        <div id="dynqas" draggable="true"   ondragstart="return dragStrart(event)">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5tcQwtA6yK2sCF7E3oN6jlML29FUePcI6Gg&s"  alt="" width="80px" height="90px"
+    </div>
+    </div>
+
+
+   
+   
+   
+   
+   
+   
+       <a href="https://cbskateshop.com.br/skate/skate-montado/?srsltid=AfmBOorcFJGQwg09yURGMyDAJ3iDpU0ChfdTG1wqQol4CUeettCbENH-" title="o chorão aprovaria isso" target="_blank"><img src="https://64.media.tumblr.com/093a1f0a905198af0976c5f7c50ccd7d/tumblr_ne8lwan89R1tmzuozo1_400.gifv" alt=""></a>
+
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+ 
+</body>
+</html>
